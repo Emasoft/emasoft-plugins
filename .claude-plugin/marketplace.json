@@ -401,7 +401,7 @@
         "repo": "Emasoft/reports-sanitizer-plugin"
       },
       "description": "Redact secrets, private paths, identity terms and terminal control characters from report files and folders with a plain script (no LLM tokens), using the same secrets-shield engine as ai-maestro-janitor. Also runs the vendored secrets-shield folder scanner.",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "author": {
         "name": "Emasoft",
         "email": "713559+Emasoft@users.noreply.github.com"
