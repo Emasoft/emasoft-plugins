@@ -9,6 +9,7 @@ A collection of high-quality Claude Code plugins for multi-agent development wor
 
 | Plugin | Version | Category | Description |
 |--------|---------|----------|-------------|
+| [3-pillars-tasks-management](https://github.com/Emasoft/3-pillars-tasks-management) | 0.1.0 | Developer Tools | TRDD, PRRD and spec tooling (trddgrep, prrdgrep, specgrep) for the 3-pillars task-management design system, shipped as self-contained bundles. |
 | [agentlenspro-review-mod](https://github.com/Emasoft/agentlenspro-review-mod) | 0.7.10 | Developer Tools | Claude Code mod: the harness itself runs the adversarial REVIEW (and, for a proposal, the MEASUREMENT) of every turn that changed something, via $.model.fork, and blocks the stop on blockers; interrupted turns are reviewed too. Needs the agentlenspro CLI. |
 | [claude-menu-system](https://github.com/Emasoft/claude-menu-system) | 0.2.2 | Developer Tools | Universal terminal-menu system for Claude Code plugins. Any agent invokes scripts/menu_write.py via Bash (~25ms) to render a JSON menu spec to a tempfile; a bundled Stop hook emits it as systemMessage at main-session turn end — the menu appears in the user terminal exactly when they can type a reply. No subagent fork, no extended-thinking overhead, no token cost to the orchestrator. |
 | [claude-plugins-validation](https://github.com/Emasoft/claude-plugins-validation) | 5.32.1 | Developer Tools | Comprehensive validation suite for Claude Code plugins, marketplaces, hooks, skills, and MCP servers. Includes 17 Python validators, 2 expert agents, and 190+ validation rules. |
@@ -25,7 +26,7 @@ A collection of high-quality Claude Code plugins for multi-agent development wor
 | [reports-sanitizer](https://github.com/Emasoft/reports-sanitizer-plugin) | 0.2.1 | Developer Tools | Redact secrets, private paths, identity terms and terminal control characters from report files and folders with a plain script (no LLM tokens), using the same secrets-shield engine as ai-maestro-janitor. Also runs the vendored secrets-shield folder scanner. |
 | [token-reporter](https://github.com/Emasoft/token-reporter-plugin) | 1.11.2 | Developer Tools | Per-operation token usage reporter for Claude Code. Shows token counts, cost estimates, tool attribution, cache efficiency, duration, bash commands, web fetches, and file activity when agents complete. Only outputs in debug mode (claude --debug). |
 
-*15 plugins*
+*16 plugins*
 
 <!-- PLUGIN-VERSIONS-END -->
 
