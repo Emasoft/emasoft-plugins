@@ -323,7 +323,7 @@
         "repo": "Emasoft/emasoft-apple-documentation-plugin"
       },
       "description": "Apple Developer Documentation for Claude Code: search iOS/macOS/SwiftUI/UIKit docs, WWDC videos, Swift/Objective-C APIs and code examples through a bundled MCP server",
-      "version": "2.2.0",
+      "version": "3.0.0",
       "author": {
         "name": "Emasoft",
         "email": "713559+Emasoft@users.noreply.github.com"
