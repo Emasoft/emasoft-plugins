@@ -418,6 +418,30 @@
         "secrets-shield"
       ],
       "category": "developer-tools"
+    },
+    {
+      "name": "3-pillars-tasks-management",
+      "source": {
+        "source": "github",
+        "repo": "Emasoft/3-pillars-tasks-management"
+      },
+      "description": "TRDD, PRRD and spec tooling (trddgrep, prrdgrep, specgrep) for the 3-pillars task-management design system, shipped as self-contained bundles.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Emasoft",
+        "email": "713559+Emasoft@users.noreply.github.com"
+      },
+      "repository": "https://github.com/Emasoft/3-pillars-tasks-management",
+      "license": "MIT",
+      "keywords": [
+        "trdd",
+        "prrd",
+        "kanban",
+        "task-management",
+        "design-docs",
+        "3-pillars"
+      ],
+      "category": "developer-tools"
     }
   ]
 }
