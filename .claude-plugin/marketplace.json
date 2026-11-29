@@ -426,7 +426,7 @@
         "repo": "Emasoft/3-pillars-tasks-management"
       },
       "description": "TRDD, PRRD and spec tooling (trddgrep, prrdgrep, specgrep) for the 3-pillars task-management design system, shipped as self-contained bundles.",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "author": {
         "name": "Emasoft",
         "email": "713559+Emasoft@users.noreply.github.com"
