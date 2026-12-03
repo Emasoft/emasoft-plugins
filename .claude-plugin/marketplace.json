@@ -317,18 +317,18 @@
       "category": "workflow"
     },
     {
-      "name": "emasoft-apple-documentation-plugin",
+      "name": "docs-librarian-agent",
       "source": {
         "source": "github",
-        "repo": "Emasoft/emasoft-apple-documentation-plugin"
+        "repo": "Emasoft/docs-librarian-agent"
       },
-      "description": "Apple Developer Documentation for Claude Code: search iOS/macOS/SwiftUI/UIKit docs, WWDC videos, Swift/Objective-C APIs and code examples through a bundled MCP server",
+      "description": "Documentation librarian for Claude Code: searches Apple developer docs (APIs, HIG, WWDC videos, SDK release notes) and the Claude Code docs and changelog through a bundled MCP server, and answers through a librarian agent that returns only the answer and its sources",
       "version": "5.1.1",
       "author": {
         "name": "Emasoft",
         "email": "713559+Emasoft@users.noreply.github.com"
       },
-      "repository": "https://github.com/Emasoft/emasoft-apple-documentation-plugin",
+      "repository": "https://github.com/Emasoft/docs-librarian-agent",
       "license": "MIT",
       "keywords": [
         "claude-code",
