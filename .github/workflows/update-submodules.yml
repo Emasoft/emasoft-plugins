@@ -205,7 +205,17 @@ jobs:
         # check so a README-only drift still produces a commit: without it the
         # table was never machine-maintained and had drifted five versions and
         # six phantom rows out of date.
-        run: python3 scripts/render_readme_table.py
+        env:
+          # Untrusted on repository_dispatch — read from the environment only.
+          PLUGIN: ${{ github.event.client_payload.plugin || inputs.plugin }}
+        run: |
+          # A plugin repo can notify before it is listed here. Rendering then would
+          # turn unrelated README drift into a direct push to main on its behalf.
+          if [ -n "$PLUGIN" ] && ! python3 -c "import json, os, sys; sys.exit(0 if any(p.get('name') == os.environ['PLUGIN'] for p in json.load(open('.claude-plugin/marketplace.json')).get('plugins', [])) else 1)"; then
+            echo "$PLUGIN is not listed in this marketplace: nothing to update"
+            exit 0
+          fi
+          python3 scripts/render_readme_table.py
 
       - name: Check for changes
         id: changes
