@@ -18,6 +18,7 @@ A collection of high-quality Claude Code plugins for multi-agent development wor
 | [emasoft-agents-discipline](https://github.com/Emasoft/emasoft-agents-discipline) | 1.0.1 | Workflow | Delegation and completion discipline for substantial autonomous agent work: a unit-count gate with a DELEGATION.md ledger and one fresh subagent per unit, plus acceptance gates with an approval-bound checker, Depth Tree decomposition, and an optional Stop hook so no leaf lands half-done. |
 | [emasoft-chat-history](https://github.com/Emasoft/emasoft-chat-history) | 1.1.7 | Workflow | Exports current session segment (since last compaction) with system-reminder stripping -- main conversation, subagent transcripts, sidechains, and debug logs in structured markdown. |
 | [emasoft-universal-clipboard](https://github.com/Emasoft/emasoft-universal-clipboard) | 1.0.2 | Workflow | Cross-platform clipboard operations for Claude Code agents. Native macOS/Windows/WSL support plus Linux scripts with Wayland, X11, and history tracking. |
+| [jev-auto-allow](https://github.com/Emasoft/jev-auto-allow) | 0.3.1 |  | Judges asks in a chain (dangerous rm, an organization requirement, else Jev, else the configured fallback); toggle with /jev-auto-allow |
 | [llm-externalizer](https://github.com/Emasoft/llm-externalizer-plugin) | 14.7.18 | Developer Tools | MCP server that offloads bounded LLM tasks from Claude Code to cheaper local (LM Studio, Ollama, vLLM, llama.cpp) or remote (OpenRouter) models. Profile-based configuration with ensemble mode, auto-batching, and secret scanning. |
 | [mods-expert-developer-plugin](https://github.com/Emasoft/mods-expert-developer-plugin) | 1.0.1 | Developer Tools | Expert agent plus 60 preserved Claude Code documentation chapters (mods, plugins, hooks, skills, subagents, marketplaces, settings) for creating, fixing, improving and evaluating Claude Code mods and plugins. |
 | [no-install-linters-expert](https://github.com/Emasoft/no-install-linters-expert) | 1.0.2 | Developer Tools | Run linters, formatters, and type-checkers without installing them using uvx, bunx, npx, and other no-install runners. Includes smart executor script and expert agent. |
@@ -26,7 +27,7 @@ A collection of high-quality Claude Code plugins for multi-agent development wor
 | [reports-sanitizer](https://github.com/Emasoft/reports-sanitizer-plugin) | 0.3.3 | Developer Tools | Redact secrets, private paths, identity terms and terminal control characters from report files and folders with a plain script (no LLM tokens), using the same secrets-shield engine as ai-maestro-janitor. Also runs the vendored secrets-shield folder scanner. |
 | [token-reporter](https://github.com/Emasoft/token-reporter-plugin) | 1.11.2 | Developer Tools | Per-operation token usage reporter for Claude Code. Shows token counts, cost estimates, tool attribution, cache efficiency, duration, bash commands, web fetches, and file activity when agents complete. Only outputs in debug mode (claude --debug). |
 
-*16 plugins*
+*17 plugins*
 
 <!-- PLUGIN-VERSIONS-END -->
 
