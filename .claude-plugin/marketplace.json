@@ -446,7 +446,7 @@
     {
       "name": "jev-auto-allow",
       "description": "Judges asks in a chain (dangerous rm, an organization requirement, else Jev, else the configured fallback); toggle with /jev-auto-allow",
-      "version": "0.3.11",
+      "version": "0.3.12",
       "source": {
         "source": "github",
         "repo": "Emasoft/jev-auto-allow"
