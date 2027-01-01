@@ -459,7 +459,7 @@
         "repo": "Emasoft/expert-forger"
       },
       "description": "Forges expert agent plugins: digests books, PDFs, docs and existing skills or agents (local or GitHub) into verified, merged knowledge, drafts the expert, and examines it against a no-plugin baseline.",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "author": {
         "name": "Emasoft",
         "email": "713559+Emasoft@users.noreply.github.com"
