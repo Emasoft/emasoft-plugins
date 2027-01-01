@@ -451,6 +451,30 @@
         "source": "github",
         "repo": "Emasoft/jev-auto-allow"
       }
+    },
+    {
+      "name": "expert-forger",
+      "source": {
+        "source": "github",
+        "repo": "Emasoft/expert-forger"
+      },
+      "description": "Forges expert agent plugins: digests books, PDFs, docs and existing skills or agents (local or GitHub) into verified, merged knowledge, drafts the expert, and examines it against a no-plugin baseline.",
+      "version": "0.5.0",
+      "author": {
+        "name": "Emasoft",
+        "email": "713559+Emasoft@users.noreply.github.com"
+      },
+      "repository": "https://github.com/Emasoft/expert-forger",
+      "license": "MIT AND Apache-2.0",
+      "keywords": [
+        "agent-builder",
+        "plugin",
+        "knowledge",
+        "expert",
+        "distillation",
+        "skills"
+      ],
+      "category": "developer-tools"
     }
   ]
 }
